@@ -1,0 +1,7 @@
+radius,median_radius_m,n_k1,n_k2,n_k3,n_l1,walk_flag_pct,walk_n,broken_mixed,broken_mixed_pct,broken_strict,broken_strict_pct,n_persons
+equal-area disc x 1,715.0,55,12,0,0,1.64,3358,1313,32.4,1139,28.1,4057
+equal-area disc x 1.25,893.0,48,8,0,0,1.43,3358,1309,32.3,1134,28.0,4057
+equal-area disc x 1.5,1072.0,43,6,0,0,1.28,3358,1306,32.2,1130,27.9,4057
+equal-area disc x 2,1429.0,36,3,0,0,1.07,3358,1301,32.1,1125,27.7,4057
+equal-area disc x 3,2144.0,12,0,0,0,0.36,3358,1291,31.8,1114,27.5,4057
+"enclosing, P/2",3342.0,0,0,0,0,0.0,3358,1284,31.6,1107,27.3,4057

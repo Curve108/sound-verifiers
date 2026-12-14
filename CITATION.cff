@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite the paper."
+title: "Sound Verifiers for LLM-Modulo Data Repair under Measurement Uncertainty"
+type: software
+authors:
+  - family-names: Lucas
+    given-names: Kervin Joshua
+    affiliation: "Cho Chun Shik Graduate School of Mobility, KAIST"
+  - family-names: Kim
+    given-names: Inhi
+    affiliation: "Cho Chun Shik Graduate School of Mobility, KAIST"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Sound Verifiers for LLM-Modulo Data Repair under Measurement Uncertainty"
+  authors:
+    - family-names: Lucas
+      given-names: Kervin Joshua
+    - family-names: Kim
+      given-names: Inhi
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027

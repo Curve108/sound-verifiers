@@ -1,0 +1,6 @@
+condition,label,persons_sent,pass_through,trips_after,walk_share_after,walk_ci,modeshare_L1,jsd_tc_vs_prerepair,jsd_ci,residual_auditor_v2_events,residual_cp_events,residual_fully_sound_events,walk_diff_vs_cp_pp,walk_diff_vs_si_july_pp,walk_diff_vs_sr_nov_pp
+cp,corrected point (July),250,0,2.68,21.0,"[16.7,25.6]",0.4123,0.3503,"[0.3247,0.3926]",191,212,178,,,
+si,deployed mixed audit (July),203,47,2.74,31.8,"[26.8,37.0]",0.2033,0.3371,"[0.3083,0.3793]",174,273,170,"+10.8 [8.0,14.2]",,
+sr,deployed mixed audit (Nov replicate),203,47,2.75,31.1,"[26.2,36.4]",0.2062,0.3364,"[0.3097,0.3781]",192,287,185,"+10.1 [7.3,13.4]","-0.7 [-1.4,-0.0]",
+fs,fully interval-sound (Nov),174,76,2.86,32.1,"[27.0,37.4]",0.1868,0.298,"[0.2704,0.3426]",198,298,159,"+11.1 [8.2,14.6]","+0.3 [-1.1,1.9]","+1.0 [-0.3,2.5]"
+fe,fully sound + enclosing radius (Nov),169,81,2.86,33.1,"[28.1,38.7]",0.1621,0.2948,"[0.2689,0.3414]",202,303,164,"+12.1 [8.9,15.8]","+1.3 [-0.5,3.3]","+2.0 [0.1,4.1]"

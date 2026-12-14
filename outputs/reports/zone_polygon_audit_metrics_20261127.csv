@@ -1,0 +1,10 @@
+geometry,n_k1,n_k2,n_k3,n_l1,k1_both_zones_agree,walk_flag_pct,walk_n,broken_mixed,broken_strict,n_persons,broken_mixed_pct,broken_strict_pct
+"disc (equal-area, submitted A1)",55,12,0,0,23,1.64,3358,1313,1139,4057,32.4,28.1
+"polyrad (polygon radius, all zones)",31,5,0,0,18,0.92,3358,1302,1125,4057,32.1,27.7
+polyrad* (disagreeing zones -> P/2),21,3,0,0,18,0.63,3358,1295,1118,4057,31.9,27.6
+"polydist, buffer 0 m",39,9,0,0,19,1.16,3358,1307,1133,4057,32.2,27.9
+"polydist, buffer 50 m",39,9,0,0,19,1.16,3358,1307,1133,4057,32.2,27.9
+"polydist, buffer 100 m",39,9,0,0,19,1.16,3358,1307,1133,4057,32.2,27.9
+"polydist, buffer 250 m",38,6,0,0,18,1.13,3358,1305,1131,4057,32.2,27.9
+"polydist, buffer 500 m",34,5,0,0,18,1.01,3358,1303,1128,4057,32.1,27.8
+half-P (register only),0,0,0,0,0,0.0,3358,1284,1107,4057,31.6,27.3

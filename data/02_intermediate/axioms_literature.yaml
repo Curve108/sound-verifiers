@@ -1,0 +1,146 @@
+# ============================================================
+# Axiom Manifest v1.1 — Neurosymbolic Mobility Framework
+# Ground-truth constraints for Symbolic Auditor
+# Date: 2026-03-20
+# ============================================================
+
+meta:
+  version: "1.1"
+  date: "2026-03-20"
+  status: "OPERATIONAL_STUDY_MANIFEST"
+  axiom_count: 15
+  description: >
+    Operational thresholds evaluated in the study. The paper does not rely
+    on the legacy literature-attribution fields in the working pipeline.
+
+# ----------------------------------------------------------
+# A. Kinematic Axioms (speed & distance bounds)
+# ----------------------------------------------------------
+kinematic:
+  walk_speed_max:
+    value: 1.8          # m/s
+    unit: "m/s"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Upper bound for general adult walking speed."
+
+  walk_speed_elderly_max:
+    value: 0.96          # m/s
+    unit: "m/s"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Upper bound for elderly (≥65 yr) walking speed."
+
+  auto_speed_max:
+    value: 60.0          # m/s  (~216 km/h)
+    unit: "m/s"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Absolute ceiling for private automobile speed."
+
+  min_walk_distance:
+    value: 100           # meters
+    unit: "m"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Minimum plausible distance for a walk trip."
+
+# ----------------------------------------------------------
+# B. Behavioral Axioms (activity duration bounds)
+# ----------------------------------------------------------
+behavioral:
+  min_duration_work:
+    value: 150           # minutes
+    unit: "min"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Minimum credible work-activity duration (~2.5 h)."
+
+  min_duration_general:
+    value: 30            # minutes
+    unit: "min"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Minimum credible duration for any non-home activity."
+
+  max_daily_travel_time:
+    value: 240           # minutes (4 hours)
+    unit: "min"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Upper-bound daily cumulative travel time."
+
+  max_daily_trips:
+    value: 12            # trips per person per day
+    unit: "count"
+    source: "Survey design ceiling (th_seq max=12)"
+    note: "Structural maximum from Daejeon 2021 HTS."
+
+# ----------------------------------------------------------
+# C. Transfer Logic Axioms (inter-modal transfer windows)
+# ----------------------------------------------------------
+transfer_logic:
+  max_transfer_walk_bike:
+    value: 5             # minutes
+    unit: "min"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Max transfer time between walk and bike legs."
+
+  max_transfer_bus_subway:
+    value: 20            # minutes
+    unit: "min"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Max transfer time between bus and subway legs."
+
+  max_transfer_any:
+    value: 30            # minutes
+    unit: "min"
+    source: "Operational threshold used in the evaluated pipeline"
+    note: "Absolute ceiling for any inter-modal transfer."
+
+# ----------------------------------------------------------
+# D. Demographic Coupling (guardian-dependent constraints)
+# ----------------------------------------------------------
+demographic_coupling:
+  infant_guardian_rule:
+    description: >
+      Children aged 0-5 must travel with a guardian (age ≥ 18).
+      Their origin, destination, departure, and arrival must
+      match the guardian's trip record exactly.
+    source: "Operational threshold used in the evaluated pipeline"
+    age_threshold_child: 5      # years
+    age_threshold_guardian: 18   # years
+    fields_must_match:
+      - "origin_zone"
+      - "destination_zone"
+      - "departure_time"
+      - "arrival_time"
+      - "travel_mode"
+
+# ----------------------------------------------------------
+# E. Logical Continuity Axioms (space-time coherence)
+#    Theoretical basis: Hägerstrand's Time Geography (1970)
+# ----------------------------------------------------------
+logical_continuity:
+  spatiotemporal_continuity:
+    description: >
+      The end location of trip T_i must equal the start location
+      of trip T_{i+1} for the same person ("No-Teleportation").
+    math: "Location_End(T_i) ≡ Location_Start(T_{i+1})"
+    tolerance_taz: true       # exact TAZ ID match
+    tolerance_distance: 500   # meters (centroid fallback)
+    tolerance_unit: "m"
+    source: "Recorded-chain consistency rule"
+    note: "Prevents spatial teleportation between consecutive trips."
+
+  temporal_non_overlap:
+    description: >
+      A person cannot depart on trip T_{i+1} before arriving
+      from trip T_i ("No-Time-Travel").
+    math: "Time_Start(T_{i+1}) ≥ Time_End(T_i)"
+    tolerance: 0              # minutes — strict inequality
+    tolerance_unit: "min"
+    source: "Recorded-chain consistency rule"
+    note: "Prevents temporal overlap / time-travel between trips."
+
+  home_anchor:
+    description: >
+      For a closed tour, the origin of the first trip must match
+      the destination of the last trip ("Completion Rule").
+    math: "Location_Start(T_1) ≡ Location_End(T_N)"
+    scope: "Internal-Daejeon personas only"
+    source: "Recorded-chain consistency rule"
+    note: "Ensures tour closure for home-based chains."

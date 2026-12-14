@@ -1,0 +1,3 @@
+condition,persons_sent,pass_through,trips_before,trips_after,self_reported_deleted,self_reported_merges,walk_share_before,walk_share_after,walk_ci,jsd_tc_vs_prerepair,jsd_ci,modeshare_L1,residual_sound_events,residual_cp_events,walk_diff_ci_lo,walk_diff_ci_hi,jsd_diff_ci_lo,jsd_diff_ci_hi,cpo_touched,cpo_n,cpo_walk_before,cpo_walk_after,bb_trips_before,bb_trips_cp,bb_trips_si
+cp,250,0,3.83,3.06,128,142,40.6,17.8,"[13.9,21.6]",0.2373,"[0.2123,0.2922]",0.4689,211,231,-14.4,-7.7,-0.0227,0.0219,42.0,47.0,76.5,24.8,4.05,3.17,3.12
+si,203,47,3.83,3.08,128,142,40.6,28.7,"[24.0,33.8]",0.2334,"[0.2091,0.2926]",0.2531,210,310,,,,,,,,,,,

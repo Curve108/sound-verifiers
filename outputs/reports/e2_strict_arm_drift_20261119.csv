@@ -1,0 +1,6 @@
+arm,compared_with,identical_prompt_persons,walk_share_reference,walk_share_arm,walk_diff_pp,walk_diff_ci,trips_per_person_reference,trips_per_person_arm,same_mode_multiset_persons,walk_ci_excludes_zero
+fs,July SI,151,19.5,18.1,-1.4,"[-2.9,-0.1]",2.69,2.68,130,True
+fs,November replicate,151,18.6,18.1,-0.5,"[-1.8,0.8]",2.71,2.68,133,False
+fe,July SI,143,19.9,17.7,-2.2,"[-3.9,-0.6]",2.67,2.64,122,True
+fe,November replicate,143,19.0,17.7,-1.3,"[-3.2,0.2]",2.69,2.64,127,False
+sr,July SI,203,20.8,20.0,-0.8,"[-1.7,0.0]",2.7,2.71,175,False
