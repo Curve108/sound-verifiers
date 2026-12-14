@@ -5,7 +5,7 @@ the paper's authors.
 
 ## 2021 Individual Travel Survey (not included)
 
-The study uses the records of Daejeon residents in the 2021 National
+The study uses the trips that start or end in Daejeon in the 2021 National
 Passenger Origin-Destination Survey's Individual Travel Survey. The source
 provider is the Korea Transport Database (KTDB), operated by the Korea
 Transport Institute. No survey record is included in any form: no person,

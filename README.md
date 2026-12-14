@@ -94,8 +94,8 @@ new runs will not match the frozen responses exactly.
 
 ## Data
 
-The survey records are not in this repository. The study uses the travel
-diaries of Daejeon residents (4,057 persons, 11,933 trips) from the Individual
+The survey records are not in this repository. The study uses the 11,933
+trips that start or end in Daejeon, made by 4,057 persons, from the Individual
 Travel Survey of Korea's 2021 National Passenger Origin-Destination Survey.
 The Korea Transport Database (KTDB) distributes the survey on application:
 
